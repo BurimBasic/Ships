@@ -1,0 +1,114 @@
+{
+  "binarySHA256": "0321608f09f4bc8a5f836451960feb2d2a9d021cf5d3b75a6d80ec1a98522f4e",
+  "level": 10,
+  "variant": 0,
+  "frames": 3600,
+  "maxConcurrent": 6,
+  "overlaps": 0,
+  "terrainIntrusions": 0,
+  "ranks": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "movement": [
+    {
+      "slot": 0,
+      "rank": 0,
+      "positions": 193,
+      "longestStop": 179,
+      "first": [
+        400,
+        48,
+        0
+      ],
+      "last": [
+        441,
+        48,
+        0
+      ]
+    },
+    {
+      "slot": 1,
+      "rank": 2,
+      "positions": 737,
+      "longestStop": 65,
+      "first": [
+        112,
+        48,
+        2
+      ],
+      "last": [
+        282,
+        144,
+        2
+      ]
+    },
+    {
+      "slot": 2,
+      "rank": 3,
+      "positions": 860,
+      "longestStop": 63,
+      "first": [
+        656,
+        48,
+        3
+      ],
+      "last": [
+        624,
+        368,
+        3
+      ]
+    },
+    {
+      "slot": 3,
+      "rank": 1,
+      "positions": 385,
+      "longestStop": 127,
+      "first": [
+        80,
+        48,
+        1
+      ],
+      "last": [
+        112,
+        355,
+        1
+      ]
+    },
+    {
+      "slot": 4,
+      "rank": 2,
+      "positions": 417,
+      "longestStop": 86,
+      "first": [
+        720,
+        48,
+        2
+      ],
+      "last": [
+        656,
+        378,
+        2
+      ]
+    },
+    {
+      "slot": 5,
+      "rank": 4,
+      "positions": 811,
+      "longestStop": 32,
+      "first": [
+        368,
+        112,
+        4
+      ],
+      "last": [
+        272,
+        166,
+        4
+      ]
+    }
+  ]
+}

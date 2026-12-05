@@ -1,0 +1,24 @@
+[
+    {
+        "mode":  "dirty",
+        "cycles":  240,
+        "run":  1,
+        "steps":  200,
+        "presentations":  200,
+        "biosTicks":  486,
+        "msPerFrame":  133.469,
+        "fps":  7.49,
+        "sha256":  "1FAD078BFADC65619ADC655E2FF0E66B1F12E023FCB860136C4DC1D7A602276B"
+    },
+    {
+        "mode":  "full",
+        "cycles":  240,
+        "run":  1,
+        "steps":  200,
+        "presentations":  200,
+        "biosTicks":  768,
+        "msPerFrame":  210.914,
+        "fps":  4.74,
+        "sha256":  "1FAD078BFADC65619ADC655E2FF0E66B1F12E023FCB860136C4DC1D7A602276B"
+    }
+]

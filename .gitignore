@@ -1,0 +1,6 @@
+/build/
+/tools/downloads/
+/tools/binutils/
+/tools/dosbox-x/
+/play/
+*.log

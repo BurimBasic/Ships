@@ -1,0 +1,13 @@
+{
+  "cycles": 4770,
+  "records": 360,
+  "maxTick": 360,
+  "maxClock": 720,
+  "spawned": 4,
+  "contacts": 4,
+  "firstContactTick": 102,
+  "acceptedShots": 5,
+  "keyFrames": 4,
+  "physicalFirePresses": 5,
+  "fireOrders": 5
+}

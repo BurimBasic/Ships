@@ -1,0 +1,8 @@
+{
+  "version": "v0.11",
+  "sha256": "0321608F09F4BC8A5F836451960FEB2D2A9D021CF5D3B75A6D80EC1A98522F4E",
+  "bytes": 55090,
+  "test": "SHIPS v0.11  GUNNER AND AUTOPILOT\r\nSHIPS /TEST PASS",
+  "scope": "local only",
+  "date": "2026-11-17"
+}

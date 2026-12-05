@@ -1,0 +1,46 @@
+[
+  {
+    "mode": "dirty",
+    "cycles": 240,
+    "run": 1,
+    "steps": 200,
+    "presentations": 200,
+    "biosTicks": 470,
+    "msPerFrame": 129.075,
+    "fps": 7.75,
+    "sha256": "CF3A802D95C17D5DD23CF81D98A93D28EC085FBFBC2FFA573246DB278471925F"
+  },
+  {
+    "mode": "dirty",
+    "cycles": 240,
+    "run": 2,
+    "steps": 200,
+    "presentations": 200,
+    "biosTicks": 470,
+    "msPerFrame": 129.075,
+    "fps": 7.75,
+    "sha256": "CF3A802D95C17D5DD23CF81D98A93D28EC085FBFBC2FFA573246DB278471925F"
+  },
+  {
+    "mode": "full",
+    "cycles": 240,
+    "run": 1,
+    "steps": 200,
+    "presentations": 200,
+    "biosTicks": 770,
+    "msPerFrame": 211.463,
+    "fps": 4.73,
+    "sha256": "CF3A802D95C17D5DD23CF81D98A93D28EC085FBFBC2FFA573246DB278471925F"
+  },
+  {
+    "mode": "full",
+    "cycles": 240,
+    "run": 2,
+    "steps": 200,
+    "presentations": 200,
+    "biosTicks": 770,
+    "msPerFrame": 211.463,
+    "fps": 4.73,
+    "sha256": "CF3A802D95C17D5DD23CF81D98A93D28EC085FBFBC2FFA573246DB278471925F"
+  }
+]

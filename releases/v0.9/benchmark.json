@@ -1,0 +1,22 @@
+[
+  {
+    "version": "old",
+    "run": 1,
+    "seconds": 10.214
+  },
+  {
+    "version": "old",
+    "run": 2,
+    "seconds": 10.174
+  },
+  {
+    "version": "new",
+    "run": 1,
+    "seconds": 10.384
+  },
+  {
+    "version": "new",
+    "run": 2,
+    "seconds": 10.493
+  }
+]

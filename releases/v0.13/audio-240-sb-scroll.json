@@ -1,0 +1,14 @@
+{
+  "mode": "sb-scroll",
+  "sbBase": 544,
+  "pwmSamples": 0,
+  "gameTicks": 3,
+  "playerX": 400,
+  "voiceStillActive": 0,
+  "biosTicks": 20,
+  "frameTicks": 41,
+  "renderedFrames": 4,
+  "cycles": 240,
+  "binarySHA256": "56A684B88B912B1282E9D9CD31D182640542AFAB0749147E15E25CDD8F1F5E13",
+  "recording": "ships_003.wav"
+}

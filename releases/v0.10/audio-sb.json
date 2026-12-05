@@ -1,0 +1,11 @@
+{
+  "mode": "sb",
+  "sbBase": 544,
+  "pwmSamples": 0,
+  "gameTicks": 45,
+  "playerX": 445,
+  "voiceStillActive": 0,
+  "biosTicks": 45,
+  "binarySHA256": "23F2A8097DCAFBC5BEEEAF90C11E57646FC82AB33CADF6E1C82D1290FA1C55E5",
+  "recording": "ships_004.wav"
+}

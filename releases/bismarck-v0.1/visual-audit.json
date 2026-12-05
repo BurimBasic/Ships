@@ -1,0 +1,10 @@
+{
+  "frames": 24,
+  "dirtyFrameComparisons": 3,
+  "hiddenContacts": true,
+  "weaponRanges": true,
+  "terrainImpact": true,
+  "roundPPI": true,
+  "sweepDirections": 3,
+  "contactFadeAndExpiry": true
+}

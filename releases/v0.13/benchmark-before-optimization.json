@@ -1,0 +1,24 @@
+[
+  {
+    "version": "old",
+    "cycles": 240,
+    "run": 1,
+    "simulationSteps": 100,
+    "presentations": 200,
+    "biosTicks": 442,
+    "millisecondsPerStep": 242.77,
+    "presentationsPerSecond": 8.24,
+    "processSeconds": 30.291
+  },
+  {
+    "version": "new",
+    "cycles": 240,
+    "run": 1,
+    "simulationSteps": 100,
+    "presentations": 200,
+    "biosTicks": 557,
+    "millisecondsPerStep": 305.935,
+    "presentationsPerSecond": 6.54,
+    "processSeconds": 36.924
+  }
+]

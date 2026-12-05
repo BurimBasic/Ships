@@ -1,0 +1,19 @@
+{
+  "version": "Bismarck Command v0.2",
+  "date": "2026-11-18",
+  "bytes": 44836,
+  "sha256": "7cf8b027d7726e6cbe481e64604d01ad8c8703fc98e4223d4f37d0b49b2caba8",
+  "architecture": "8086 real mode",
+  "visualFrames": 38,
+  "dosTestStages": 12,
+  "verifiedCycles": [
+    240,
+    4770
+  ],
+  "battleSteps": 950,
+  "battleSunk": 8,
+  "battleHull": 36,
+  "reproducibleBuild": true,
+  "campaignUnchanged": true,
+  "physicalXT": "open"
+}

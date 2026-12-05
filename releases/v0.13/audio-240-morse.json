@@ -1,0 +1,14 @@
+{
+  "mode": "morse",
+  "sbBase": 0,
+  "pwmSamples": 0,
+  "gameTicks": 28,
+  "playerX": 413,
+  "voiceStillActive": 0,
+  "biosTicks": 57,
+  "frameTicks": 0,
+  "renderedFrames": 28,
+  "cycles": 240,
+  "binarySHA256": "56A684B88B912B1282E9D9CD31D182640542AFAB0749147E15E25CDD8F1F5E13",
+  "recording": "ships_001.wav"
+}

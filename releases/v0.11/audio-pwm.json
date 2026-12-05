@@ -1,0 +1,20 @@
+{
+  "mode": "pwm",
+  "sbBase": 0,
+  "pwmSamples": 11127,
+  "gameTicks": 44,
+  "playerX": 442,
+  "voiceStillActive": 0,
+  "biosTicks": 44,
+  "frameTicks": 89,
+  "renderedFrames": 44,
+  "binarySHA256": "0321608F09F4BC8A5F836451960FEB2D2A9D021CF5D3B75A6D80EC1A98522F4E",
+  "recording": "ships_009.wav",
+  "audio": {
+    "sampleRate": 48000,
+    "bits": 16,
+    "rms": 2634,
+    "nonzeroSamples": 522388,
+    "recordingSHA256": "d40c95f4a5b93c1a1244377805fa195ef5d8605d3520a6ca1930eb162393582e"
+  }
+}

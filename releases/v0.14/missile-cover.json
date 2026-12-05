@@ -1,0 +1,29 @@
+{
+  "source": "real Bismarck salvo",
+  "shots": [
+    {
+      "active": 1,
+      "type": 4,
+      "owner": 1,
+      "x": 192,
+      "y": 124,
+      "lives": 3
+    },
+    {
+      "active": 1,
+      "type": 4,
+      "owner": 1,
+      "x": 192,
+      "y": 127,
+      "lives": 3
+    },
+    {
+      "active": 0,
+      "type": 4,
+      "owner": 1,
+      "x": 192,
+      "y": 130,
+      "lives": 3
+    }
+  ]
+}

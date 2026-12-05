@@ -1,0 +1,16 @@
+* text=auto
+*.S text eol=lf
+*.inc text eol=lf
+*.mjs text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+Makefile text eol=lf
+*.COM -text
+*.BIN -text
+*.B8 -text
+*.TRK -text
+*.png -text
+*.gif -text
+*.wav -text
+*.zip -text

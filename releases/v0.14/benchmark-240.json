@@ -1,0 +1,50 @@
+[
+  {
+    "version": "old",
+    "cycles": 240,
+    "run": 1,
+    "simulationSteps": 100,
+    "presentations": 200,
+    "biosTicks": 351,
+    "millisecondsPerStep": 192.788,
+    "presentationsPerSecond": 10.37,
+    "processSeconds": 25.565,
+    "sourceBinarySHA256": "04B4AD990847F0580A77ADA82846BE62B48012891466488A9D980BE45ADB7FC6"
+  },
+  {
+    "version": "old",
+    "cycles": 240,
+    "run": 2,
+    "simulationSteps": 100,
+    "presentations": 200,
+    "biosTicks": 351,
+    "millisecondsPerStep": 192.788,
+    "presentationsPerSecond": 10.37,
+    "processSeconds": 25.546,
+    "sourceBinarySHA256": "04B4AD990847F0580A77ADA82846BE62B48012891466488A9D980BE45ADB7FC6"
+  },
+  {
+    "version": "new",
+    "cycles": 240,
+    "run": 1,
+    "simulationSteps": 100,
+    "presentations": 200,
+    "biosTicks": 351,
+    "millisecondsPerStep": 192.788,
+    "presentationsPerSecond": 10.37,
+    "processSeconds": 25.529,
+    "sourceBinarySHA256": "04B4AD990847F0580A77ADA82846BE62B48012891466488A9D980BE45ADB7FC6"
+  },
+  {
+    "version": "new",
+    "cycles": 240,
+    "run": 2,
+    "simulationSteps": 100,
+    "presentations": 200,
+    "biosTicks": 351,
+    "millisecondsPerStep": 192.788,
+    "presentationsPerSecond": 10.37,
+    "processSeconds": 25.522,
+    "sourceBinarySHA256": "04B4AD990847F0580A77ADA82846BE62B48012891466488A9D980BE45ADB7FC6"
+  }
+]

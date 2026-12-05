@@ -1,0 +1,7 @@
+{
+  "bytes": 53992,
+  "sha256": "1FAD078BFADC65619ADC655E2FF0E66B1F12E023FCB860136C4DC1D7A602276B",
+  "reproducible": true,
+  "assembler": "GNU .arch i8086",
+  "stackReserve": 11288
+}

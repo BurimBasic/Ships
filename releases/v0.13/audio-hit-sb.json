@@ -1,0 +1,21 @@
+{
+  "mode": "hit-sb",
+  "sbBase": 544,
+  "pwmSamples": 0,
+  "gameTicks": 8,
+  "playerX": 400,
+  "voiceStillActive": 0,
+  "biosTicks": 8,
+  "frameTicks": 0,
+  "renderedFrames": 8,
+  "cycles": 4770,
+  "binarySHA256": "56A684B88B912B1282E9D9CD31D182640542AFAB0749147E15E25CDD8F1F5E13",
+  "recording": "ships_009.wav",
+  "audio": {
+    "sampleRate": 48000,
+    "bits": 16,
+    "rms": 1470,
+    "nonzeroSamples": 144856,
+    "recordingSHA256": "5985cd6ca9b08bbca649e8b116c1f45fbc68f0d14acca707e45756680da46f65"
+  }
+}

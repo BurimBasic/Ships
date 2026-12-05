@@ -1,0 +1,13 @@
+{
+  "steps": 960,
+  "sunk": 8,
+  "hull": 34,
+  "victory": true,
+  "spawnGenerations": 8,
+  "maxLive": 4,
+  "terrainChecks": 15986,
+  "minEnemySeparation": 115,
+  "minPlayerHullGap": 54,
+  "maxConsecutiveStuck": 0,
+  "movementSteps": 1712
+}

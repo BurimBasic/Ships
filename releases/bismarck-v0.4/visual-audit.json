@@ -1,0 +1,20 @@
+{
+  "frames": 46,
+  "dirtyFrameComparisons": 7,
+  "hiddenContacts": true,
+  "weaponRanges": true,
+  "terrainImpact": true,
+  "matchingLetteredGrid": true,
+  "offsetSectorRadar": true,
+  "contactFadeAndExpiry": true,
+  "paperChartWithPencilTrace": true,
+  "animatedSalvo": true,
+  "realBismarckImpact": true,
+  "nearMissNoDamage": true,
+  "noRadarAim": true,
+  "greySmoke": true,
+  "largeShipEchoes": true,
+  "visibleEndState": true,
+  "restartAndFire": true,
+  "blindCoordinateMissile": true
+}

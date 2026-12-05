@@ -1,0 +1,20 @@
+{
+  "binarySHA256": "0321608f09f4bc8a5f836451960feb2d2a9d021cf5d3b75a6d80ec1a98522f4e",
+  "pilot": {
+    "ticks": 1125,
+    "sunk": 6,
+    "lives": 3,
+    "base": 8,
+    "state": 2,
+    "x": 156,
+    "y": 433
+  },
+  "camera": {
+    "presentations": 480,
+    "maxStep": 2,
+    "reversals": 0,
+    "halfPhaseFrames": 78,
+    "worldPixelsVerified": 98304,
+    "dirtyRestore": "PASS"
+  }
+}

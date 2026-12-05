@@ -1,0 +1,57 @@
+{
+  "frames": 600,
+  "overlaps": 0,
+  "terrainIntrusions": 0,
+  "effectCleanup": "PASS",
+  "hudPreserved": "PASS",
+  "movement": [
+    {
+      "slot": 0,
+      "positions": 113,
+      "first": [
+        136,
+        24
+      ],
+      "last": [
+        136,
+        109
+      ]
+    },
+    {
+      "slot": 1,
+      "positions": 177,
+      "first": [
+        56,
+        24
+      ],
+      "last": [
+        88,
+        136
+      ]
+    },
+    {
+      "slot": 2,
+      "positions": 145,
+      "first": [
+        216,
+        24
+      ],
+      "last": [
+        184,
+        136
+      ]
+    },
+    {
+      "slot": 3,
+      "positions": 65,
+      "first": [
+        136,
+        24
+      ],
+      "last": [
+        136,
+        88
+      ]
+    }
+  ]
+}

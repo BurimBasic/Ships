@@ -1,0 +1,14 @@
+{
+  "version": "0.14",
+  "bytes": 56305,
+  "sha256": "04B4AD990847F0580A77ADA82846BE62B48012891466488A9D980BE45ADB7FC6",
+  "testCycles": 240,
+  "launchCycles": 4770,
+  "unit": "PASS",
+  "realCGAFrames": 42,
+  "missileCover": "PASS",
+  "effectsAt240": "PASS",
+  "effectsAt4770": "PASS",
+  "reproducibleBuild": "PASS",
+  "installedRetest": "PASS"
+}

@@ -1,0 +1,381 @@
+[
+    {
+        "level":  1,
+        "goal":  4,
+        "steps":  545,
+        "sunk":  4,
+        "hull":  36,
+        "victory":  true,
+        "tactics":  false,
+        "ranks":  [
+                      4
+                  ],
+        "roles":  [
+                      0,
+                      1
+                  ],
+        "phases":  [
+                       0
+                   ],
+        "shots":  0,
+        "withdrawMoves":  0,
+        "attackMoves":  730,
+        "regroups":  0,
+        "playerOrders":  {
+                             "guns":  0,
+                             "mortar":  6,
+                             "missile":  2
+                         },
+        "spawnGenerations":  4,
+        "maxLive":  3,
+        "terrainChecks":  4558,
+        "minEnemySeparation":  160,
+        "minPlayerHullGap":  204,
+        "maxConsecutiveStuck":  0,
+        "movementSteps":  825
+    },
+    {
+        "level":  2,
+        "goal":  5,
+        "steps":  541,
+        "sunk":  5,
+        "hull":  36,
+        "victory":  true,
+        "tactics":  false,
+        "ranks":  [
+                      4
+                  ],
+        "roles":  [
+                      0,
+                      1
+                  ],
+        "phases":  [
+                       0
+                   ],
+        "shots":  0,
+        "withdrawMoves":  0,
+        "attackMoves":  853,
+        "regroups":  0,
+        "playerOrders":  {
+                             "guns":  1,
+                             "mortar":  6,
+                             "missile":  2
+                         },
+        "spawnGenerations":  5,
+        "maxLive":  3,
+        "terrainChecks":  5316,
+        "minEnemySeparation":  113,
+        "minPlayerHullGap":  196,
+        "maxConsecutiveStuck":  0,
+        "movementSteps":  962
+    },
+    {
+        "level":  3,
+        "goal":  6,
+        "steps":  774,
+        "sunk":  6,
+        "hull":  36,
+        "victory":  true,
+        "tactics":  false,
+        "ranks":  [
+                      3,
+                      4
+                  ],
+        "roles":  [
+                      0,
+                      1
+                  ],
+        "phases":  [
+                       0
+                   ],
+        "shots":  0,
+        "withdrawMoves":  0,
+        "attackMoves":  944,
+        "regroups":  0,
+        "playerOrders":  {
+                             "guns":  0,
+                             "mortar":  10,
+                             "missile":  1
+                         },
+        "spawnGenerations":  6,
+        "maxLive":  3,
+        "terrainChecks":  8092,
+        "minEnemySeparation":  160,
+        "minPlayerHullGap":  195,
+        "maxConsecutiveStuck":  0,
+        "movementSteps":  1016
+    },
+    {
+        "level":  4,
+        "goal":  7,
+        "steps":  788,
+        "sunk":  7,
+        "hull":  36,
+        "victory":  true,
+        "tactics":  false,
+        "ranks":  [
+                      3,
+                      4
+                  ],
+        "roles":  [
+                      0,
+                      1
+                  ],
+        "phases":  [
+                       0
+                   ],
+        "shots":  0,
+        "withdrawMoves":  0,
+        "attackMoves":  1230,
+        "regroups":  0,
+        "playerOrders":  {
+                             "guns":  2,
+                             "mortar":  9,
+                             "missile":  3
+                         },
+        "spawnGenerations":  7,
+        "maxLive":  4,
+        "terrainChecks":  9718,
+        "minEnemySeparation":  130,
+        "minPlayerHullGap":  187,
+        "maxConsecutiveStuck":  0,
+        "movementSteps":  1357
+    },
+    {
+        "level":  5,
+        "goal":  8,
+        "steps":  1045,
+        "sunk":  8,
+        "hull":  35,
+        "victory":  true,
+        "tactics":  false,
+        "ranks":  [
+                      2,
+                      3,
+                      4
+                  ],
+        "roles":  [
+                      0,
+                      1,
+                      2
+                  ],
+        "phases":  [
+                       0,
+                       2
+                   ],
+        "shots":  1,
+        "withdrawMoves":  10,
+        "attackMoves":  1436,
+        "regroups":  0,
+        "playerOrders":  {
+                             "guns":  0,
+                             "mortar":  13,
+                             "missile":  4
+                         },
+        "spawnGenerations":  8,
+        "maxLive":  4,
+        "terrainChecks":  15630,
+        "minEnemySeparation":  150,
+        "minPlayerHullGap":  182,
+        "maxConsecutiveStuck":  0,
+        "movementSteps":  1555
+    },
+    {
+        "level":  6,
+        "goal":  9,
+        "steps":  1240,
+        "sunk":  9,
+        "hull":  36,
+        "victory":  true,
+        "tactics":  false,
+        "ranks":  [
+                      2,
+                      3,
+                      4
+                  ],
+        "roles":  [
+                      0,
+                      1,
+                      2
+                  ],
+        "phases":  [
+                       0
+                   ],
+        "shots":  0,
+        "withdrawMoves":  0,
+        "attackMoves":  1571,
+        "regroups":  0,
+        "playerOrders":  {
+                             "guns":  0,
+                             "mortar":  16,
+                             "missile":  4
+                         },
+        "spawnGenerations":  9,
+        "maxLive":  4,
+        "terrainChecks":  18290,
+        "minEnemySeparation":  160,
+        "minPlayerHullGap":  199,
+        "maxConsecutiveStuck":  0,
+        "movementSteps":  1699
+    },
+    {
+        "level":  7,
+        "goal":  10,
+        "steps":  1289,
+        "sunk":  10,
+        "hull":  34,
+        "victory":  true,
+        "tactics":  false,
+        "ranks":  [
+                      2,
+                      3,
+                      4
+                  ],
+        "roles":  [
+                      0,
+                      1,
+                      2
+                  ],
+        "phases":  [
+                       0,
+                       2
+                   ],
+        "shots":  2,
+        "withdrawMoves":  77,
+        "attackMoves":  1959,
+        "regroups":  0,
+        "playerOrders":  {
+                             "guns":  2,
+                             "mortar":  17,
+                             "missile":  6
+                         },
+        "spawnGenerations":  10,
+        "maxLive":  4,
+        "terrainChecks":  21458,
+        "minEnemySeparation":  160,
+        "minPlayerHullGap":  150,
+        "maxConsecutiveStuck":  0,
+        "movementSteps":  2190
+    },
+    {
+        "level":  8,
+        "goal":  12,
+        "steps":  1429,
+        "sunk":  12,
+        "hull":  35,
+        "victory":  true,
+        "tactics":  false,
+        "ranks":  [
+                      1,
+                      2,
+                      3,
+                      4
+                  ],
+        "roles":  [
+                      0,
+                      1,
+                      2
+                  ],
+        "phases":  [
+                       0
+                   ],
+        "shots":  1,
+        "withdrawMoves":  0,
+        "attackMoves":  1807,
+        "regroups":  0,
+        "playerOrders":  {
+                             "guns":  1,
+                             "mortar":  19,
+                             "missile":  5
+                         },
+        "spawnGenerations":  12,
+        "maxLive":  4,
+        "terrainChecks":  24414,
+        "minEnemySeparation":  160,
+        "minPlayerHullGap":  210,
+        "maxConsecutiveStuck":  0,
+        "movementSteps":  1903
+    },
+    {
+        "level":  9,
+        "goal":  14,
+        "steps":  1749,
+        "sunk":  14,
+        "hull":  35,
+        "victory":  true,
+        "tactics":  false,
+        "ranks":  [
+                      1,
+                      2,
+                      3,
+                      4
+                  ],
+        "roles":  [
+                      0,
+                      1,
+                      2
+                  ],
+        "phases":  [
+                       0,
+                       1,
+                       2
+                   ],
+        "shots":  2,
+        "withdrawMoves":  0,
+        "attackMoves":  2399,
+        "regroups":  0,
+        "playerOrders":  {
+                             "guns":  2,
+                             "mortar":  21,
+                             "missile":  7
+                         },
+        "spawnGenerations":  14,
+        "maxLive":  4,
+        "terrainChecks":  29876,
+        "minEnemySeparation":  160,
+        "minPlayerHullGap":  199,
+        "maxConsecutiveStuck":  0,
+        "movementSteps":  2509
+    },
+    {
+        "level":  10,
+        "goal":  16,
+        "steps":  2542,
+        "sunk":  16,
+        "hull":  34,
+        "victory":  true,
+        "tactics":  false,
+        "ranks":  [
+                      1,
+                      2,
+                      3,
+                      4
+                  ],
+        "roles":  [
+                      0,
+                      1,
+                      2
+                  ],
+        "phases":  [
+                       0,
+                       1,
+                       2
+                   ],
+        "shots":  2,
+        "withdrawMoves":  0,
+        "attackMoves":  2855,
+        "regroups":  0,
+        "playerOrders":  {
+                             "guns":  3,
+                             "mortar":  27,
+                             "missile":  7
+                         },
+        "spawnGenerations":  16,
+        "maxLive":  4,
+        "terrainChecks":  38810,
+        "minEnemySeparation":  160,
+        "minPlayerHullGap":  185,
+        "maxConsecutiveStuck":  0,
+        "movementSteps":  2968
+    }
+]

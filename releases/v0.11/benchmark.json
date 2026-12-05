@@ -1,0 +1,38 @@
+[
+  {
+    "version": "old",
+    "run": 1,
+    "simulationSteps": 300,
+    "presentations": 300,
+    "biosTicks": 42,
+    "millisecondsPerStep": 7.69,
+    "processSeconds": 4.3
+  },
+  {
+    "version": "old",
+    "run": 2,
+    "simulationSteps": 300,
+    "presentations": 300,
+    "biosTicks": 42,
+    "millisecondsPerStep": 7.69,
+    "processSeconds": 3.511
+  },
+  {
+    "version": "new",
+    "run": 1,
+    "simulationSteps": 300,
+    "presentations": 600,
+    "biosTicks": 86,
+    "millisecondsPerStep": 15.745,
+    "processSeconds": 6.025
+  },
+  {
+    "version": "new",
+    "run": 2,
+    "simulationSteps": 300,
+    "presentations": 600,
+    "biosTicks": 86,
+    "millisecondsPerStep": 15.745,
+    "processSeconds": 6.007
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "version": "0.13",
+  "bytes": 55209,
+  "sha256": "56A684B88B912B1282E9D9CD31D182640542AFAB0749147E15E25CDD8F1F5E13",
+  "cycles": 240,
+  "unit": "PASS",
+  "realCGAFrames": 39,
+  "visualAudit": "PASS",
+  "reproducibleBuild": "PASS",
+  "installedRetest": "PASS",
+  "performanceAt240": "scrolling improved; heavy combat and PWM remain open"
+}

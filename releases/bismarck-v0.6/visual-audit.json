@@ -1,0 +1,30 @@
+{
+  "frames": 58,
+  "dirtyFrameComparisons": 10,
+  "hiddenContacts": true,
+  "weaponRanges": true,
+  "terrainImpact": true,
+  "matchingLetteredGrid": true,
+  "offsetSectorRadar": true,
+  "contactFadeAndExpiry": true,
+  "paperChartWithPencilTrace": true,
+  "animatedSalvo": true,
+  "realBismarckImpact": true,
+  "nearMissNoDamage": true,
+  "noRadarAim": true,
+  "greySmoke": true,
+  "largeShipEchoes": true,
+  "visibleEndState": true,
+  "restartAndFire": true,
+  "blindCoordinateMissile": true,
+  "radialDistanceReadout": true,
+  "cachedPencilReach": true,
+  "rangeArcRoundTrip": true,
+  "mortarOverMountains": true,
+  "distinctRankPixels": [
+    8,
+    12,
+    15,
+    19
+  ]
+}

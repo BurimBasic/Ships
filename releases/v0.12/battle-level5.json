@@ -1,0 +1,10 @@
+{
+  "level": 5,
+  "ticks": 6000,
+  "sunk": 12,
+  "lives": 2,
+  "base": 8,
+  "state": 0,
+  "bossHP": 0,
+  "sha256": "C0FEE3BAED23775B354E59C94FC1246690367880F5D4D638DABC4ECFC928D5AB"
+}

@@ -10,7 +10,11 @@ jobs:
       - uses: actions/checkout@v4
       - name: GNU as / ld 8086-only static build
         run: make clean all test
-      - name: Verify tested v0.8 binary exactly matches rebuilt release
+      - name: Regenerate embedded Command art and routes reproducibly
+        run: |
+          make generate-command
+          git diff --exit-code -- src/command-data.inc
+      - name: Verify tested v0.14 binary exactly matches rebuilt release
         run: |
           sha256sum dist/SHIPS.COM
-          echo "75575e760b0390df7a9fc76bcf29534f1b7f9872aa36aeadb88eb158ec096d60  dist/SHIPS.COM" | sha256sum -c -
+          echo "04b4ad990847f0580a77ada82846be62b48012891466488a9d980be45adb7fc6  dist/SHIPS.COM" | sha256sum -c -

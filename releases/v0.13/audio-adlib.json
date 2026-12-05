@@ -1,0 +1,21 @@
+{
+  "mode": "adlib",
+  "sbBase": 0,
+  "pwmSamples": 4951,
+  "gameTicks": 20,
+  "playerX": 405,
+  "voiceStillActive": 0,
+  "biosTicks": 20,
+  "frameTicks": 40,
+  "renderedFrames": 20,
+  "cycles": 4770,
+  "binarySHA256": "56A684B88B912B1282E9D9CD31D182640542AFAB0749147E15E25CDD8F1F5E13",
+  "recording": "ships_018.wav",
+  "audio": {
+    "sampleRate": 48000,
+    "bits": 16,
+    "rms": 2349,
+    "nonzeroSamples": 394356,
+    "recordingSHA256": "b739aa6016727ea9e8c7fcb3e1ee6c2614cd0a4c57b874803627198d4ad23be4"
+  }
+}

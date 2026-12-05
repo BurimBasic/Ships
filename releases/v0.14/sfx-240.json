@@ -1,0 +1,21 @@
+{
+  "cycles": 240,
+  "frameTicks": 109,
+  "gameTicks": 39,
+  "events": 9,
+  "pending": 0,
+  "effectSteps": 54,
+  "biosTicks": 54,
+  "playerX": 432,
+  "renderedFrames": 39,
+  "recording": "ships_001.wav",
+  "sha256": "04B4AD990847F0580A77ADA82846BE62B48012891466488A9D980BE45ADB7FC6",
+  "audio": {
+    "rate": 48000,
+    "channels": 2,
+    "rms": 1529,
+    "nonzeroFrames": 275017,
+    "firstSoundSeconds": 9.271,
+    "sha256": "d4db7a06342f0760f95bf6c38f91d6bd659481c6d382758337b2eed48151ca82"
+  }
+}
